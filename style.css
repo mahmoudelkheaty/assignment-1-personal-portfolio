@@ -1,0 +1,75 @@
+body{
+    background-color: #1B3C53;
+}
+/*.back-color{
+    background-color: #456882;
+}*/
+h1, h3{
+    text-align: center;
+}
+h2{
+    color: aqua;
+}
+h3{
+    color: aquamarine;
+}
+.contaier{
+    background-color: #234C6A;
+}
+.section-modifier{
+    /*float: left;*/
+    width: 80%;
+    box-sizing: border-box;
+    background-color: #456882;
+    margin-left: 10%;
+    padding-bottom: 1%;
+    margin-bottom: 20px;
+}
+
+img{
+    width: 20%;
+    border-radius: 50%;
+}
+
+.used{
+    width: 32%;
+    background-color: #1D546D;
+    float: left;
+    box-sizing: border-box;
+    margin-left: 1%;
+}/*
+.pic-left{
+    float: left;
+}*/
+.clear-fix{
+    clear: both;
+}
+.Experience{
+    display: flex;
+}
+.left{
+    text-align: left;
+}
+.center{
+    text-align: center;
+}
+/*
+.content-right{
+    float: right;
+}*/
+/*.postion-fix{
+    float: left;
+}*/
+.about-me{
+    display: flex;
+}
+.pic-size{
+    width: 30%;
+}
+.content{
+    width: 70%;
+}
+
+/*.Experience-container{
+    display: flex;
+}*/
